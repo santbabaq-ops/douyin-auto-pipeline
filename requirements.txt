@@ -1,0 +1,21 @@
+# 抖音自动视频生成管道依赖
+
+# 核心依赖
+edge-tts>=6.1.12
+moviepy>=1.0.3
+openai>=1.12.0
+pyyaml>=6.0.1
+requests>=2.31.0
+Pillow>=10.2.0
+
+# CLI框架
+click>=8.1.7
+
+# 视频编解码（moviepy依赖）
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+ffmpeg-python>=0.2.0
+
+# 依赖版本锁定（可选）
+# decorator>=5.1.1
+# tqdm>=4.66.1

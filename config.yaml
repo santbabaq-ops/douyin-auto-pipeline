@@ -1,0 +1,79 @@
+# 抖音自动视频生成管道配置文件
+# 请根据实际情况修改以下配置
+
+# LLM API配置 (支持OpenAI兼容接口)
+llm:
+  # API基础URL（如使用OpenAI官方API则填写 https://api.openai.com/v1）
+  base_url: "https://api.new-shrimp.icu/v1"
+  # API密钥
+  api_key: "sk-55v24HhBghGYNVNb8KQfhk3PdvD6sknY50JEIgpUSE9wVYy9"
+  # 模型名称
+  model: "MiniMax-M2.7"
+  # 请求超时时间（秒）
+  timeout: 120
+  # 脚本最短时长（秒）
+  min_duration: 15
+  # 脚本最长时长（秒）
+  max_duration: 60
+
+# TTS配置
+tts:
+  # 语音名称（Edge-TTS支持的中文语音）
+  voice: "zh-CN-XiaoxiaoNeural"
+  # 语速（-50% 到 +100%）
+  rate: "+0%"
+  # 音调（-50% 到 +50%）
+  pitch: "+0Hz"
+
+# 视频配置
+video:
+  # 视频分辨率（抖音推荐9:16竖屏）
+  width: 1080
+  height: 1920
+  # 帧率
+  fps: 30
+  # 视频码率（Mbps）
+  bitrate: 8
+  # 字幕样式
+  subtitle:
+    # 字体颜色（白色）
+    color: "white"
+    # 字体大小
+    font_size: 60
+    # 字幕位置（底部距画面底部百分比）
+    position: 0.15
+    # 描边颜色（黑色）
+    stroke_color: "black"
+    # 描边宽度
+    stroke_width: 3
+
+# 热门话题配置
+topics:
+  # 话题来源：weibo（微博热搜）、douyin（抖音热搜）、random（随机生成）
+  source: "weibo"
+  # 自定义话题列表（当source为custom时使用）
+  custom_topics:
+    - 科技
+    - 美食
+    - 旅游
+    - 健身
+    - 时尚
+    - 音乐
+    - 电影
+    - 读书
+    - 宠物
+    - 搞笑
+  # 微博热搜API（备用）
+  weibo_api: "https://weibo.com/ajax/side/hotSearch"
+
+# 输出配置
+output:
+  # 输出目录
+  directory: "output"
+  # 临时文件保留（调试用）
+  keep_temp: false
+
+# 日志配置
+logging:
+  # 日志级别：DEBUG、INFO、WARNING、ERROR
+  level: "INFO"
