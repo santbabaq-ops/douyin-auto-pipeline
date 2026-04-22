@@ -1,6 +1,24 @@
 # 抖音自动视频生成管道
 
-一款基于Python的全自动抖音短视频生成工具，支持从热门话题发现、脚本生成、TTS配音、字幕制作到视频合成的完整流程。
+> 🎬 一款基于Python的全自动抖音短视频生成工具，支持从热门话题发现、脚本生成、TTS配音、字幕制作到视频合成的完整流程。
+
+## 💡 项目灵感
+
+本项目灵感来源于 GitHub 上的多个 YouTube Shorts 自动化项目，核心架构借鉴了以下开源项目：
+
+| 项目 | 地址 | 灵感点 |
+|------|------|--------|
+| AutoShorts | 搜索 `auto youtube shorts ai generate` | AI 生成短视频的整体流程 |
+| Fully Automated YouTube Shorts Pipeline | n8n + AI agents + FFmpeg | 自动发现热门趋势 → 生成脚本 → 创建视频的完整流水线 |
+| Auto YouTube Shorts with AI | AI 生成话题、脚本、图片、TTS、渲染、上传 | 自改进反馈循环 |
+| YouTube Shorts Auto-post | 端到端自动化发布 | 批量生成+自动上传 |
+
+**核心思路：** 将 YouTube Shorts 的自动化内容生成流水线移植到抖音生态，主要改动：
+- 📐 竖屏 9:16（1080×1920）适配抖音
+- 🗣️ 中文 TTS 配音（edge-tts，微软免费接口）
+- 🔥 话题源改为微博热搜（更贴近国内热点）
+- 🔧 LLM 支持国内 API 供应商（OpenAI 兼容接口）
+- 📝 中文字幕样式优化（白字黑描边，底部居中）
 
 ## 功能特性
 
@@ -22,7 +40,7 @@
 ### 1. 克隆项目
 
 ```bash
-git clone https://github.com/your-repo/douyin-auto-pipeline.git
+git clone https://github.com/santbabaq-ops/douyin-auto-pipeline.git
 cd douyin-auto-pipeline
 ```
 
